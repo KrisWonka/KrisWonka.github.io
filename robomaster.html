@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RoboMaster Engineer — SCARA Arm Design — Tian (Kris) Xia</title>
-<meta name="description" content="Designing the SCARA arm on a RoboMaster Engineer robot: why the configuration is PRRRR, why both shoulder motors live at the tail, and why the beam is a carbo">
+<meta name="description" content="Designing the SCARA arm on a RoboMaster Engineer robot: why a SCARA on a vertical lift, why both shoulder motors live at the tail, and why the beam is a carbo">
 <link rel="canonical" href="https://krisxia.com/robomaster.html">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <meta name="theme-color" content="#141a19">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Tian (Kris) Xia">
 <meta property="og:title" content="RoboMaster Engineer — SCARA Arm Design — Tian (Kris) Xia">
-<meta property="og:description" content="Designing the SCARA arm on a RoboMaster Engineer robot: why the configuration is PRRRR, why both shoulder motors live at the tail, and why the beam is a carbo">
+<meta property="og:description" content="Designing the SCARA arm on a RoboMaster Engineer robot: why a SCARA on a vertical lift, why both shoulder motors live at the tail, and why the beam is a carbo">
 <meta property="og:url" content="https://krisxia.com/robomaster.html">
 <meta property="og:image" content="https://krisxia.com/assets/og/robomaster.jpg?v=1788221884">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RoboMaster Engineer — SCARA Arm Design — Tian (Kris) Xia">
-<meta name="twitter:description" content="Designing the SCARA arm on a RoboMaster Engineer robot: why the configuration is PRRRR, why both shoulder motors live at the tail, and why the beam is a carbo">
+<meta name="twitter:description" content="Designing the SCARA arm on a RoboMaster Engineer robot: why a SCARA on a vertical lift, why both shoulder motors live at the tail, and why the beam is a carbo">
 <meta name="twitter:image" content="https://krisxia.com/assets/og/robomaster.jpg?v=1788221884">
 <link rel="preload" href="assets/fonts/archivo-600-800-latin.woff2?v=1788221884" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/source-serif-4-400-600-latin.woff2?v=1788221884" as="font" type="font/woff2" crossorigin>
@@ -57,7 +57,7 @@
     </div>
 
     <dl class="specs solo">
-      <div><dt>Configuration</dt><dd>PRRRR<small>one prismatic axis, four revolute</small></dd></div>
+      <div><dt>Configuration</dt><dd>1 P + 6 R<small>one prismatic axis, six revolute joints</small></dd></div>
     </dl>
   </div>
 </header>
@@ -71,7 +71,7 @@
     <div class="phase-head">
       <span class="phase-tag">Step 1</span>
       <h2>Why a SCARA, and what that buys the rest of the design</h2>
-      <span class="phase-sub">PRRRR &mdash; one prismatic axis, four revolute</span>
+      <span class="phase-sub">One prismatic axis, six revolute joints</span>
     </div>
 
 
@@ -83,8 +83,9 @@
         around.
       </p>
       <p>
-        So the arm is <strong>PRRRR</strong>: a prismatic axis doing the whole tall Z, and four
-        revolute joints doing the rest. Both shoulder axes are vertical, so the links fold in a
+        So the arm is <strong>a SCARA on a vertical lift</strong>: a prismatic axis doing the whole tall Z,
+        two revolute joints placing the cube in the plane, and a four-joint wrist (yaw, roll, yaw, roll)
+        turning it to the angle the exchange station asks for. Both shoulder axes are vertical, so the links fold in a
         horizontal plane and the rail sets the height on its own. Three things follow:
       </p>
       <ul class="plain">
@@ -507,8 +508,8 @@
         <div>
         <p class="scope">
       The Engineer is one robot in a university RoboMaster team, and a team builds it.
-      <b>I co-designed its mechanism with a teammate</b>: I found an open-source SCARA design and
-      reworked it into the PRRRR arm on this page, and I designed the two-stage lead-screw lift,
+      <b>I co-designed its mechanism with a teammate</b>: together we designed the SCARA arm on this
+      page from the classic SCARA layout, and I designed the two-stage lead-screw lift,
       choosing its parts together with him. Between us that covered configuration, link lengths,
       motor placement, section and material, and the shafting and bearings.
     </p>
