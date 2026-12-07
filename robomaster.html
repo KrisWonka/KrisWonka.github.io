@@ -376,14 +376,15 @@
         each wheel module on a simple trailing arm with a spring-damper. The part worth writing down is a failure.
       </p>
       <p class="scope">
-        The carbon plates either side of each wheel axle were joined <b>only at the top</b>. That
-        makes each plate a <b>cantilever</b>: load the wheel and the lower edge deflects, and the
-        flange bearing in the mecanum hub <b>walks out of the plate</b>. The wheel set goes loose.
+        Each wheel set sat between two carbon plates, but <b>nothing clamped it along the axle</b>.
+        Inspecting the robot after matches, we found the plates had worked loose from their brackets
+        and bent, and sometimes a wheel set had <b>slid out and jammed</b>.
       </p>
       <p>
-        The fix closes the cantilever rather than stiffening it: a <b>plane needle-roller bearing</b>
-        on the outer edge of the outer plate, clamped with <b>M6 screws</b>, so the plate is
-        supported at both ends instead of one.
+        The fix is a <b>plane needle-roller bearing</b> at the outer plate. Without it there was no way
+        to clamp the wheel set along the axle, because the wheel has to keep turning. With it, the
+        axle <b>clamps the whole wheel set tight</b> and the bearing carries that axial load while the
+        wheel spins. The screws got threadlocker, and the wheel sets stayed tight for the rest of the season.
       </p>
     </div>
 
@@ -400,8 +401,8 @@
         <img src="assets/robomaster/wheel_iso.jpg?v=1788221888" width="1075" height="1279" loading="lazy"
              alt="Isometric CAD section of the wheel module and its suspension: the carbon side plate cut away to show the motor, the hub bearing and the rocker linkage with its coil-over spring.">
         <figcaption>
-          <b>The outer edge of the outer plate is where the added bearing and the M6 clamp go</b>,
-          turning a cantilever into a supported span.
+          <b>The outer plate is where the added bearing goes</b>: it lets the axle clamp the wheel set
+          tight while the wheel turns.
         </figcaption>
       </figure>
     </div>
